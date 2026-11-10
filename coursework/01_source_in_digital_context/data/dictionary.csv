@@ -1,0 +1,65 @@
+variable,code,label_ru,rule
+in_aggregates,yes,запись входит в итоги AidData,Recommended_for_Aggregates = Yes
+in_aggregates,no,запись не входит в итоги,"отменённые, обещания, рамочные соглашения"
+exclusion_reason,NA,не применимо (запись входит в итоги),
+exclusion_reason,cancelled,проект отменён,Status = Cancelled
+exclusion_reason,pledge,"только обещание, без подписанного соглашения",Status = Pipeline: Pledge
+exclusion_reason,umbrella,рамочное соглашение; деньги учтены в других записях,Umbrella = Yes
+exclusion_reason,other,иная причина,"резерв, в данных не встречается"
+period_id,P1,1970–1990: безвозмездная помощь и беспроцентные займы правительства КНР под сельские проекты и дороги,по году обязательства (year)
+period_id,P2,1991–2005: малые беспроцентные займы и гранты МОФКОМ; списание старого долга,по году обязательства (year)
+period_id,P3,"2006–2012: крупные экспортные кредиты госбанков (CDB, Эксимбанк) под связь и энергетику",по году обязательства (year)
+period_id,P4,2013–2017: крупные займы Эксимбанка под транспорт и энергетику (пик),по году обязательства (year)
+period_id,P5,2018–2025: реструктуризация долга; новые займы почти прекращены,по году обязательства (year)
+creditor_group,mofcom,Министерство коммерции КНР (МОФКОМ),в названии кредитора есть Ministry of Commerce
+creditor_group,exim,Эксимбанк КНР,головная организация Export-Import Bank of China
+creditor_group,cdb,Банк развития Китая,головная организация China Development Bank
+creditor_group,comm_bank,"государственные коммерческие банки (ICBC, CCB и др.)",головная организация - коммерческий банк
+creditor_group,soe,"государственные компании (ZTE, CRCC, CET и др.)",все прочие кредиторы-компании
+creditor_group,gov_other,"другие госорганы КНР (посольство, Минобразования, неуказанный орган)",PRC Central Government / Unspecified / Public University без МОФКОМ
+creditor_group,subnational,власти провинций и городов КНР,PRC Subnational Government
+form,grant,"безвозмездная помощь (грант, техпомощь, стипендии)",Flow_Type = Grant / Free-standing technical assistance / Scholarships
+form,debt_relief,списание долга,Flow_Type = Debt forgiveness
+form,loan_interest_free,беспроцентный заём,Loan и Interest_Free_Loan = Yes
+form,loan_concessional,льготный заём,Loan и Flow_Class = ODA
+form,loan_commercial,коммерческий или экспортный заём,Loan и Flow_Class = OOF
+form,loan_unclear,заём с неясными условиями,Loan и Flow_Class = Vague
+form,rescheduling,реструктуризация (отсрочка) долга,Flow_Type = Debt rescheduling
+form,unclear,тип не определён,Flow_Type = Vague TBD; помечены как неопределимые
+sector_group,hardware,"транспорт, энергетика, связь","сектора OECD 210, 230, 220"
+sector_group,economy,"промышленность, сельское хозяйство, финансы, торговля","сектора 320, 310, 240, 330"
+sector_group,social,"образование, здравоохранение, вода, госуправление, соцобъекты","сектора 110, 120, 140, 150, 160"
+sector_group,humanitarian,чрезвычайная и продовольственная помощь,"сектора 720, 520"
+sector_group,debt,операции с долгом,сектор 600
+sector_group,other,прочее и не указано,"сектора 410, 430, 998"
+date_estimated,yes,"дата оценена AidData, надёжен только год",Commitment_Date_Estimated = Yes
+date_estimated,no,дата из документа,
+interest_free,yes,беспроцентный,
+interest_free,no,с процентом,
+interest_free,NA,не применимо: запись не заём,
+infrastructure,yes,строительство или ремонт объекта,Infrastructure = Yes
+infrastructure,no,не строительство,поле AidData пусто
+amount_estimated,yes,сумма оценена AidData,
+amount_estimated,no,сумма из документа,
+amount_estimated,NA,суммы нет,
+chinese_contractor,yes,среди исполнителей есть китайская организация,в Implementing_Agencies_Type есть Chinese
+chinese_contractor,no,исполнители не китайские,
+chinese_contractor,NA,исполнитель не указан в AidData,
+financial_distress,yes,есть признаки проблем с выплатой,Financial_Distress = Yes
+financial_distress,not_found,признаков в AidData не найдено,"заём, поле пусто"
+financial_distress,NA,не применимо: запись не заём,
+flow_class,ODA,официальная помощь развитию,по правилам ОЭСР
+flow_class,OOF,прочие официальные потоки (коммерческие условия),
+flow_class,Vague (ODA or OOF),неясно,
+status,Cancelled,отменён,словарь AidData
+status,Completion,завершён,словарь AidData
+status,Implementation,реализуется,словарь AidData
+status,Pipeline: Commitment,"соглашение подписано, работ ещё нет",словарь AidData
+status,Pipeline: Pledge,только обещание,словарь AidData
+flow_type,Debt forgiveness,списание долга,словарь AidData
+flow_type,Debt rescheduling,реструктуризация долга,словарь AidData
+flow_type,Free-standing technical assistance,техническая помощь,словарь AidData
+flow_type,Grant,грант,словарь AidData
+flow_type,Loan,заём,словарь AidData
+flow_type,Scholarships/training in the donor country,стипендии и обучение в Китае,словарь AidData
+flow_type,Vague TBD,не определено,словарь AidData

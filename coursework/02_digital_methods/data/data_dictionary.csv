@@ -1,0 +1,16 @@
+column,meaning,unit,time,place,source,missing
+object_id,код займа в датасете автора (ET0001…); не меняется,код,2000–2023,Эфиопия,присваивается автором (bondarev_2026/data/dataset.csv),пропусков нет
+aiddata_id,номер записи в базе AidData,код,2000–2023,Эфиопия,"AidData. China’s Global Loans and Grants Dataset, Version 1.0 (2025), лист CLG-Global 1.0_Records, поле AidData_Record_ID",пропусков нет
+year,год подписания кредитного соглашения,год,2000–2023,Эфиопия,"AidData. China’s Global Loans and Grants Dataset, Version 1.0 (2025), лист CLG-Global 1.0_Records, поле Commitment_Year",пропусков нет
+period_id,"этап периодизации автора: P2 2000–2005, P3 2006–2012, P4 2013–2017, P5 2018–2023",код,по году,Эфиопия,вычислено из year,пропусков нет
+creditor_group,"группа кредитора: mofcom, exim, cdb, comm_bank, soe",код,год подписания,КНР (кредитор),правило автора по полю Funding_Agencies_Parent,пропусков нет
+sector_group,"группа отраслей: hardware (транспорт, энергетика, связь), economy, social и др.",код,год подписания,Эфиопия,правило автора по полю Sector_Name,пропусков нет
+form,"форма займа по AidData: loan_interest_free, loan_concessional (ODA), loan_commercial (OOF), loan_unclear",код,год подписания,Эфиопия,поля Flow_Class и Interest_Free_Loan,пропусков нет
+amount_musd,сумма займа по соглашению,млн долл. США в ценах 2023 г.,год подписания,Эфиопия,"AidData. China’s Global Loans and Grants Dataset, Version 1.0 (2025), лист CLG-Global 1.0_Records, поле Amount_Constant_USD_2023",пропусков нет; 0 не встречается
+interest_rate,"процентная ставка в момент подписания; для плавающей ставки это базовая ставка (например, LIBOR) того дня плюс маржа",% годовых; 0 = беспроцентный заём (измеренный ноль),год подписания,Эфиопия,"AidData. China’s Global Loans and Grants Dataset, Version 1.0 (2025), лист CLG-Global 1.0_Records, поле Interest_at_T0",пусто = условия неизвестны (5 займов)
+maturity_years,срок займа от подписания до последнего платежа,лет,год подписания,Эфиопия,"AidData. China’s Global Loans and Grants Dataset, Version 1.0 (2025), лист CLG-Global 1.0_Records, поле Maturity",пусто = неизвестно (5 займов)
+grace_years,льготный период: сколько лет не нужно гасить основной долг,лет,год подписания,Эфиопия,"AidData. China’s Global Loans and Grants Dataset, Version 1.0 (2025), лист CLG-Global 1.0_Records, поле Grace_Period",пусто = неизвестно (5 займов)
+grant_element,"грант-элемент по методике ОЭСР: насколько заём выгоднее рыночного; считается из ставки, срока и льготного периода, поэтому в кластерный расчёт не входит","%; 0 = рыночные условия, 100 = подарок",год подписания,Эфиопия,"AidData. China’s Global Loans and Grants Dataset, Version 1.0 (2025), лист CLG-Global 1.0_Records, поле Grant_Element_OECD_Cash_Flow",пусто = неизвестно (5 займов)
+rate_type,"тип ставки: Fixed (фиксированная), Variable (плавающая), Unknown",код,год подписания,Эфиопия,"AidData. China’s Global Loans and Grants Dataset, Version 1.0 (2025), лист CLG-Global 1.0_Records, поле Interest_Rate_Type",Unknown = неизвестно
+title,название записи в AidData на английском,текст,год подписания,Эфиопия,"AidData. China’s Global Loans and Grants Dataset, Version 1.0 (2025), лист CLG-Global 1.0_Records, поле Title",пропусков нет
+source,ссылка на запись-источник,текст,—,—,присваивается автором,пропусков нет

@@ -1,0 +1,4 @@
+cluster,interest_rate,maturity_years,grace_years,grant_element,amount_musd,amount_median,sum_bn,n
+0,1.38,20.53,8.22,62.72,136.79,120.5,4.38,32
+1,3.15,12.18,3.5,34.35,290.32,159.7,8.13,28
+2,6.49,13.81,3.98,18.29,246.25,54.2,5.17,21

@@ -1,0 +1,34 @@
+variable,type,allowed_values,missing,definition,source_field,example
+project_id,строка,ET0001–ET0358,нет,Уникальный ID записи в этом датасете; присвоен по возрастанию aiddata_id,присваивается автором,ET0124
+aiddata_id,целое,ID AidData,нет,Номер записи в AidData CLG-Global 1.0 (стабильный),AidData_Record_ID,59129
+in_aggregates,список,yes; no,нет,Входит ли запись в итоговые суммы AidData,Recommended_for_Aggregates,yes
+exclusion_reason,список,NA; cancelled; pledge; umbrella,NA = не применимо (305 из 358),Почему запись не входит в итоги,"Status, Umbrella",pledge
+year,целое,2000–2023,нет,Год подписания соглашения (обязательства),Commitment_Year,2006
+commitment_date,дата ISO 8601,2000-01-01 – 2023-12-31,нет,"Дата обязательства. Если date_estimated = yes, точный день неизвестен и дата условная (часто 1 января)",Commitment_Date,2006-10-06
+date_estimated,список,yes; no,нет,Оценила ли AidData дату сама (точный день в источниках не найден),Commitment_Date_Estimated,no
+period_id,список,P2–P5 (P1 в данных нет),нет,Этап периодизации по году (см. periods.csv),вычисляется из year,P3
+title,текст,англ. название,нет,Название проекта в AidData (без перевода),Title,ZTE provides $1.53 billion…
+creditor,текст,названия организаций через |,NA = не указан (0 из 358),"Китайская организация, давшая деньги",Funding_Agencies,China Development Bank (CDB)
+creditor_group,список,см. dictionary.csv,нет,Группа кредитора,Funding_Agencies_Parent + правило,cdb
+recipient,текст,названия через |,NA = не указан в AidData (53 из 358),Эфиопская (или иная) организация-получатель,Direct_Receiving_Agencies,Ethiopian Telecommunications Corporation
+recipient_type,список AidData,словарь AidData,NA = не указан (53 из 358),Тип получателя,Direct_Receiving_Agencies_Type,Recipient State-owned Company
+flow_type,список AidData,см. dictionary.csv,нет,Вид передачи средств по AidData,Flow_Type,Loan
+form,список,см. dictionary.csv,нет,"Форма присутствия (наша типология, M04)",Flow_Type + Flow_Class + Interest_Free_Loan,loan_commercial
+flow_class,список,ODA; OOF; Vague (ODA or OOF),нет,Класс потока по правилам ОЭСР,Flow_Class,OOF
+interest_free,список,yes; no; NA,NA = не заём (250 из 358),Беспроцентный ли заём,Interest_Free_Loan,no
+sector_code,целое,3-значный код OECD,нет,Отрасль по коду ОЭСР,Sector_Code,220
+sector_name,список AidData,названия секторов OECD,нет,Название отрасли,Sector_Name,COMMUNICATIONS
+sector_group,список,см. dictionary.csv,нет,Укрупнённая группа отраслей,правило по sector_name,hardware
+infrastructure,список,yes; no,нет,Строительство или ремонт физического объекта,Infrastructure,yes
+amount_usd2023,число,"> 0, долл. США 2023 г.",NA = сумма не указана в источниках (126 из 358),Сумма обязательства в постоянных долларах 2023 г. (с учётом инфляции),Amount_Constant_USD_2023,2872430967.14
+amount_nominal_usd,число,"> 0, долл. США того года",NA = сумма не указана (126 из 358),Сумма в долларах года подписания (номинал),Amount_Nominal_USD,1530725000.0
+amount_estimated,список,yes; no; NA,NA = суммы нет (126 из 358),Оценила ли AidData сумму сама,Amount_Estimated,no
+status,список AidData,см. dictionary.csv,нет,Состояние проекта на октябрь 2025 г.,Status,Completion
+parent_group,строка,метка группы AidData,NA = запись не входит в группу (230 из 358),"Общая метка связанных записей (например, части одного проекта)",Parent_ID,594
+contractor,текст,названия через |,NA = не указан (192 из 358),"Исполнители проекта (подрядчики, ведомства)",Implementing_Agencies,ZTE Corporation
+chinese_contractor,список,yes; no; NA,NA = исполнитель не указан (192 из 358),Есть ли среди исполнителей китайская организация,Implementing_Agencies_Type,yes
+financial_distress,список,yes; not_found; NA,NA = не заём (250 из 358),Признаки проблем с выплатой займа,Financial_Distress,yes
+source_count,целое,≥ 1,нет,Сколько источников подтверждает запись в AidData,Total_Source_Count,21
+official_source_count,целое,≥ 0,нет,"Сколько из них официальных (документы правительств, банков)",Official_Source_Count,4
+source_url,строка,URL,NA = нет ссылки (0 из 358),Первая ссылка из списка источников AidData,All_Source_URLs (первый элемент),http://www.ifpri.org/…
+source,строка,"AidData CLG-Global 1.0, record N",нет,Провенанс строки: база и номер записи,присваивается автором,"AidData CLG-Global 1.0, record 59129"

@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+~$*
+AidDatas_CLG_Global_Dataset_v1.0.xlsx
+*.zip

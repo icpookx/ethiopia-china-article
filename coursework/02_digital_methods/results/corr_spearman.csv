@@ -1,0 +1,6 @@
+,amount_musd,interest_rate,maturity_years,grace_years,year
+amount_musd,1.0,0.003,0.159,-0.071,0.424
+interest_rate,0.003,1.0,-0.543,-0.572,-0.021
+maturity_years,0.159,-0.543,1.0,0.835,0.048
+grace_years,-0.071,-0.572,0.835,1.0,-0.091
+year,0.424,-0.021,0.048,-0.091,1.0
