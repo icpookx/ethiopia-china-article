@@ -32,8 +32,8 @@
 - [ ] 中国对外直接投资统计公报 (МОФКОМ) 2018–2024 — китайские ПИИ в Эфиопию.
 
 ## 5. Для раздела 1970–1991 (первоисточники, добавлено 11.11.2026)
-- [ ] Bartke W. The Economic Aid of the PR China to Developing and Socialist Countries. 2nd ed. München: K. G. Saur, 1989 — статья «Ethiopia» (с. 63). Ссылка Dropbox в записи AidData 594: https://www.dropbox.com/s/hfyu04y2pljstwy/Bartke%201989%20The%20Economic%20Aid%20of%20the%20PR%20China%20to%20Developing%20and%20Socialist%20Countries.pdf?dl=0
-- [ ] Teh-chang Lin, диссертация (условия займа 1971 г.): https://www.dropbox.com/s/23hjy9c1eifa9b7/Lin%20dissertation.pdf?dl=0
-- [ ] CIA. The New Chinese Aid Offensive, 1970–75 (ER IR 75-21, Nov 1975): https://www.cia.gov/readingroom/document/cia-rdp86t00608r000500200022-2 — проверить табл. 1 (Эфиопия: 84 / выбрано 2) и номер страницы.
-- [ ] CIA. Weekly Summary Special Report «Chinese Aid in the Third World» (1972): https://www.cia.gov/readingroom/node/640737
-- [ ] Shinn D. H. Ethiopia and China: Two Former Empires Connect in the 20th Century // International Journal of Ethiopian Studies. 2014. Vol. 8, No. 1–2 (ResearchGate).
+- [x] Bartke W. The Economic Aid of the PR China to Developing and Socialist Countries. 2nd ed. München: K. G. Saur, 1989 — статья «Ethiopia» (с. 63). Ссылка Dropbox в записи AidData 594: https://www.dropbox.com/s/hfyu04y2pljstwy/Bartke%201989%20The%20Economic%20Aid%20of%20the%20PR%20China%20to%20Developing%20and%20Socialist%20Countries.pdf?dl=0
+- [x] Teh-chang Lin, диссертация (условия займа 1971 г.): https://www.dropbox.com/s/23hjy9c1eifa9b7/Lin%20dissertation.pdf?dl=0
+- [x] CIA. The New Chinese Aid Offensive, 1970–75 (ER IR 75-21, Nov 1975): https://www.cia.gov/readingroom/document/cia-rdp86t00608r000500200022-2 — проверить табл. 1 (Эфиопия: 84 / выбрано 2) и номер страницы.
+- [x] CIA. Weekly Summary Special Report «Chinese Aid in the Third World» (1972): https://www.cia.gov/readingroom/node/640737
+- [x] Shinn D. H. Ethiopia and China: Two Former Empires Connect in the 20th Century // International Journal of Ethiopian Studies. 2014. Vol. 8, No. 1–2 (ResearchGate).
